@@ -1,0 +1,56 @@
+1. ¿Qué es GIT?
+
+Git es un sistema de control de versiones distribuido que permite llevar el control de los cambios realizados en un proyecto, principalmente en proyectos de programación.
+
+Permite guardar diferentes versiones del proyecto, regresar a versiones anteriores en caso de errores y trabajar de manera organizada. También facilita el trabajo en equipo, ya que varias personas pueden colaborar sin perder el historial de cambios.
+
+2. ¿Cuáles son los comandos más importantes y para qué sirven?
+
+git init
+Inicia un repositorio Git en una carpeta del proyecto.
+
+git clone
+Copia un repositorio que se encuentra en internet hacia la computadora.
+
+git status
+Muestra el estado actual del repositorio, indicando qué archivos han sido modificados, agregados o no rastreados.
+
+git add
+Agrega archivos al área de preparación (staging area) antes de guardarlos definitivamente.
+
+git commit -m "mensaje"
+Guarda los cambios realizados y crea un registro (snapshot) con una descripción.
+
+git push
+Sube los cambios guardados al repositorio remoto, por ejemplo en GitHub.
+
+git pull
+Descarga y actualiza el repositorio local con los cambios más recientes del repositorio remoto.
+
+3. ¿Cuál es la diferencia entre Git y GitHub?
+
+Git:
+Es un programa que se instala en la computadora y permite controlar versiones del código de manera local.
+
+GitHub:
+Es una plataforma en internet que permite almacenar repositorios Git en la nube y compartirlos con otras personas.
+
+Diferencia principal:
+Git es la herramienta que controla versiones.
+GitHub es el sitio web donde se almacenan y comparten los repositorios creados con Git.
+
+4. Enumere los comandos para subir cambios a un repositorio
+
+git status
+
+git add .
+
+git commit -m "Descripción de los cambios"
+
+git push
+
+5. ¿Qué es una branch?
+
+Una branch (rama) es una línea de desarrollo independiente dentro de un proyecto.
+
+Permite trabajar en nuevas funciones o realizar pruebas sin afectar la versión principal del proyecto. También facilita que varias personas trabajen al mismo tiempo en diferentes partes del mismo proyecto.
